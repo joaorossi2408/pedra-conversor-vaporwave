@@ -1,0 +1,98 @@
+:root,
+[data-theme='day'] {
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Fundo Dia Solar (Frutiger Aero + céu limpo) */
+  --bg-sky: linear-gradient(180deg, #b8e3ff 0%, #e4f4ff 48%, #d7f5ea 100%);
+  --bg-horizon-glow: radial-gradient(ellipse 80% 45% at 50% 100%, rgba(114, 224, 152, 0.32), transparent 72%);
+  --grid-line: rgba(18, 90, 178, 0.08);
+  --grid-accent: rgba(243, 140, 192, 0.14);
+
+  /* Tipografia */
+  --ink-primary: #0e1a2b;
+  --ink-secondary: #355070;
+  --ink-muted: #5a7392;
+
+  /* Superfícies & Janela 90s/XP */
+  --nav-glass: rgba(255, 255, 255, 0.76);
+  --nav-border: rgba(255, 255, 255, 0.92);
+  --xp-frame-bg: #dbe9f8;
+  --xp-frame-border: #1754b8;
+  --xp-frame-highlight: rgba(255, 255, 255, 0.9);
+  --xp-body-bg: rgba(248, 252, 255, 0.92);
+  --xp-panel-bg: #ffffff;
+  --xp-panel-border: #b6cae2;
+  --xp-statusbar-bg: #e7f0fa;
+  --xp-statusbar-border: #bfd2e8;
+
+  /* Barra de título Luna/XP brilhante */
+  --xp-titlebar-bg: linear-gradient(
+    180deg,
+    #4ba1ff 0%,
+    #2578f2 14%,
+    #1862d9 52%,
+    #1454c4 56%,
+    #247af0 88%,
+    #3c95ff 100%
+  );
+  --xp-titlebar-text: #ffffff;
+  --xp-shadow: 0 22px 50px -18px rgba(15, 58, 128, 0.34), 0 4px 12px rgba(15, 58, 128, 0.12);
+
+  /* Acentos */
+  --aero-blue-grad: linear-gradient(180deg, #42c6ff 0%, #1084ff 50%, #056be6 52%, #1da1ff 100%);
+  --aero-lime-grad: linear-gradient(180deg, #9cf053 0%, #44c93d 50%, #31b02a 52%, #5de04c 100%);
+  --vapor-pink: #ec5ca7;
+  --vapor-pink-soft: rgba(236, 92, 167, 0.12);
+  --lcd-bg: #0c1f2e;
+  --lcd-border: #7f9db9;
+  --lcd-text: #7ef7d4;
+}
+
+[data-theme='twilight'] {
+  /* Fundo Twilight (crepúsculo + reflexo âmbar/ciano) */
+  --bg-sky: linear-gradient(180deg, #090f1f 0%, #121d38 55%, #1d1a34 100%);
+  --bg-horizon-glow: radial-gradient(ellipse 75% 45% at 50% 100%, rgba(230, 174, 108, 0.2), transparent 70%);
+  --grid-line: rgba(66, 211, 242, 0.09);
+  --grid-accent: rgba(243, 130, 196, 0.14);
+
+  /* Tipografia */
+  --ink-primary: #eef5ff;
+  --ink-secondary: #b7c8e4;
+  --ink-muted: #7f96ba;
+
+  /* Superfícies & Janela 90s/XP Dark Chrome */
+  --nav-glass: rgba(15, 24, 46, 0.78);
+  --nav-border: rgba(130, 176, 240, 0.26);
+  --xp-frame-bg: #172540;
+  --xp-frame-border: #3a6bc4;
+  --xp-frame-highlight: rgba(140, 195, 255, 0.26);
+  --xp-body-bg: rgba(14, 22, 40, 0.9);
+  --xp-panel-bg: rgba(20, 31, 56, 0.92);
+  --xp-panel-border: #2c436e;
+  --xp-statusbar-bg: #111b31;
+  --xp-statusbar-border: #263b62;
+
+  /* Barra de título Twilight metálica */
+  --xp-titlebar-bg: linear-gradient(
+    180deg,
+    #3f73c7 0%,
+    #244c94 18%,
+    #183670 52%,
+    #132b5c 56%,
+    #214b8f 90%,
+    #3467b8 100%
+  );
+  --xp-titlebar-text: #f5f9ff;
+  --xp-shadow: 0 26px 60px -16px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(98, 165, 255, 0.16);
+
+  /* Acentos */
+  --aero-blue-grad: linear-gradient(180deg, #4cd3ff 0%, #1786f5 50%, #0d6ed9 52%, #26a7ff 100%);
+  --aero-lime-grad: linear-gradient(180deg, #98ee55 0%, #40c439 50%, #2ea628 52%, #52d846 100%);
+  --vapor-pink: #ff7cc2;
+  --vapor-pink-soft: rgba(255, 124, 194, 0.16);
+  --lcd-bg: #07111e;
+  --lcd-border: #335584;
+  --lcd-text: #6bf7d6;
+}
