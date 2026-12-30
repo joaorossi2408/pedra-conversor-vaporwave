@@ -1,0 +1,35 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+
+management:
+  server:
+    address: 127.0.0.1
+    port: 8081
+
+pedra:
+  cors:
+    allowed-origins:
+      - ${FRONTEND_ORIGIN}
+  media:
+    work-dir: /tmp/pedra-media-jobs
+  newsletter:
+    provider: resend
+    from-email: ${NEWSLETTER_FROM_EMAIL}
+    from-name: ${NEWSLETTER_FROM_NAME:Pedra Media}
+    public-base-url: ${PUBLIC_API_BASE_URL}
+    ip-hash-salt: ${NEWSLETTER_IP_HASH_SALT}
+    resend-api-key: ${RESEND_API_KEY}
+  security:
+    trust-cloudflare-header: true
+    turnstile:
+      enabled: true
+      secret-key: ${TURNSTILE_SECRET_KEY}
+      verify-url: https://challenges.cloudflare.com/turnstile/v0/siteverify
+    rate-limit:
+      inspect-per-minute: 15
+      jobs-per-ten-minutes: 3
+      subscribe-per-hour: 3
+      max-tracked-ips: 10000

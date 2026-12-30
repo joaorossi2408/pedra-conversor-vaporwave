@@ -1,0 +1,27 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: pedra-media-db
+    environment:
+      POSTGRES_DB: pedra_media
+      POSTGRES_USER: pedra_user
+      POSTGRES_PASSWORD: pedra_dev_password
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pedra_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pedra_user -d pedra_media"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: pedra-media-mailpit
+    ports:
+      - "127.0.0.1:1025:1025" # SMTP local
+      - "127.0.0.1:8025:8025" # Interface web: http://localhost:8025
+
+volumes:
+  pedra_pgdata:

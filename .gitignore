@@ -1,0 +1,41 @@
+﻿# Build Maven / Java
+backend/target/
+**/target/
+*.class
+*.jar
+*.war
+
+# Logs e arquivos temporarios
+*.log
+hs_err_pid*
+replay_pid*
+*.tmp
+
+# Midia gerada em testes locais
+*.mp3
+*.mp4
+*.webm
+*.part
+pedra-media-jobs/
+
+# Variaveis de ambiente e segredos locais
+.env
+.env.*
+!.env.example
+
+# IDEs e editores
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Frontend (para quando entrar depois)
+node_modules/
+dist/

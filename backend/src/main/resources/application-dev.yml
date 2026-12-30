@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pedra_media
+    username: pedra_user
+    password: pedra_dev_password
+  mail:
+    host: 127.0.0.1
+    port: 1025
+
+management:
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    com.conversor.pedra.media: DEBUG
+
+    
